@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plailist Radio — Classic Rock on WLTJ 92.9-HD3 Pittsburgh | We Play for Tomorrow</title>
+<meta name="description" content="Plailist Radio on Channel 92 HD3, WLTJ 92.9-HD3 Pittsburgh, Pennsylvania. Classic rock from the 1960's through the early 2000's with an ai host who knows the albums. Tomorrow's playlist published today, artist search for the next 7 days, top 20 most played.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RadioStation","name":"Plailist Radio — Channel 92 HD3 WLTJ","slogan":"We Play for Tomorrow","broadcastFrequency":"92.9-HD3","callSign":"WLTJ-HD3","areaServed":"Pittsburgh, Pennsylvania","genre":"Classic Rock"}
+</script>
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Verdana,Geneva,sans-serif;background:#1a0b2e;color:#fff7e6}
+  .rainbow{height:14px;background:linear-gradient(90deg,#ff3b30,#ff9500,#ffcc00,#34c759,#0a84ff,#bf5af2)}
+  header{padding:38px 20px 26px;text-align:center;background:radial-gradient(ellipse at 50% -20%,#5e2b97,#1a0b2e 70%)}
+  header img{width:min(520px,92vw);filter:drop-shadow(0 0 14px rgba(255,255,255,.85)) drop-shadow(0 0 34px rgba(255,255,255,.45))}
+  h1{font-family:"Cooper Black","Arial Black",sans-serif;font-size:clamp(44px,9vw,96px);letter-spacing:1px;line-height:.95;
+     background:linear-gradient(180deg,#ffe259,#ffa751 55%,#ff5e62);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tag{font-family:"Cooper Black","Arial Black",sans-serif;font-size:clamp(20px,4vw,36px);color:#7ee8fa;margin-top:10px}
+  .sub{margin-top:12px;color:#e6d7ff;font-size:15px}
+  .gold{font-family:"Cooper Black","Arial Black",sans-serif;color:#ffd60a}
+  .ticker{overflow:hidden;white-space:nowrap;background:#ffcc00;color:#1a0b2e;font-weight:bold;padding:10px 0;font-size:17px}
+  .ticker span{display:inline-block;padding-left:100%;animation:scroll 30s linear infinite}
+  @keyframes scroll{to{transform:translateX(-100%)}}
+  main{max-width:980px;margin:0 auto;padding:26px 16px 50px;display:grid;gap:22px}
+  section{border-radius:20px;padding:22px;border:3px solid rgba(255,255,255,.35);
+          box-shadow:0 0 16px rgba(255,255,255,.35),0 0 42px rgba(255,255,255,.14)}
+  h2{font-family:"Cooper Black","Arial Black",sans-serif;font-size:30px;margin-bottom:14px}
+  .tomorrow{background:linear-gradient(135deg,#3b1054,#6a1b6e)} .tomorrow h2{color:#ffd60a}
+  .top20{background:linear-gradient(135deg,#0b3556,#0a5c63)} .top20 h2{color:#7ee8fa}
+  .search{background:linear-gradient(135deg,#5c1a1a,#8a3324)} .search h2{color:#ffb3ab}
+  .artists{background:linear-gradient(135deg,#173d1a,#3f6212)} .artists h2{color:#bef264}
+  table{width:100%;border-collapse:collapse;font-size:16px}
+  td{padding:7px 6px;border-bottom:1px solid rgba(255,255,255,.15)}
+  td.time{font-weight:bold;color:#ffd60a;white-space:nowrap;width:120px}
+  td.n{font-family:"Cooper Black","Arial Black",sans-serif;color:#ffcc00;width:44px;font-size:20px}
+  .searchbox{display:flex;gap:10px;flex-wrap:wrap}
+  input{flex:1;min-width:200px;padding:14px 16px;border-radius:999px;border:none;font-size:18px}
+  button{padding:14px 26px;border-radius:999px;border:none;background:#ffcc00;color:#1a0b2e;
+         font-family:"Cooper Black","Arial Black",sans-serif;font-size:18px;cursor:pointer}
+  .result{margin-top:14px;font-size:16px;line-height:1.7;max-height:420px;overflow:auto}
+  .result b{color:#ffd60a}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .card{background:rgba(0,0,0,.28);border-radius:16px;padding:16px}
+  .card h3{font-family:"Cooper Black","Arial Black",sans-serif;color:#bef264;margin-bottom:8px}
+  footer{text-align:center;padding:24px;color:#cbb8f5;font-size:14px;line-height:1.7}
+</style></head><body>
+<div class="rainbow"></div>
+<header>
+  <img src="channel92-hd3-wltj.png" alt="Channel 92 HD3 WLTJ — Pittsburgh's Classic Rock Station">
+  <div class="sub gold" style="font-size:21px;margin-top:14px">Plailist Radio lives on 92.9-HD3</div>
+  <h1>PLAILIST RADIO</h1>
+  <div class="tag">We Play for Tomorrow</div>
+  <div class="sub">Classic rock with an "ai" host who knows the albums — and tomorrow's playlist, published today.</div>
+  <div class="sub gold" style="font-size:19px">Classic Rock from the 1960's through the early 2000's — a song earns "classic" here.</div>
+  <div class="sub gold" style="font-size:18px">Our ai DJ Nicole is coming soon.</div>
+</header>
+<div style="text-align:center;padding:12px 16px;color:#e6d7ff;font-size:15px">Sorry, no Listen Live — our music licensing doesn't cover streaming. Hear us on 92.9-HD3.</div>
+<div class="ticker"><span id="ticker">Loading the playlist…</span></div>
+<main>
+  <section class="tomorrow"><h2>Tomorrow on Plailist</h2>
+    <div id="tomorrow">Loading…</div>
+    <p style="margin-top:12px;color:#e6d7ff">Nobody publishes tomorrow's playlist. We do.</p>
+  </section>
+  <section class="search"><h2>When's my artist on?</h2>
+    <div class="searchbox"><input id="q" placeholder="Elton John" aria-label="Artist search"><button id="go">Find the next 7 days</button></div>
+    <div class="result" id="result">Type an artist and see every play scheduled for the next 7 days.</div>
+  </section>
+  <section class="top20"><h2>Top 20 — Most Played This Week</h2><div id="top20">Loading…</div></section>
+  <section class="artists"><h2>Know the Artists</h2>
+    <div class="cards">
+      <div class="card"><h3>The Jaggerz</h3><p>Pittsburgh's own. "The Rapper" took a Beaver County band national in 1970 — and it's still in our heaviest rotation.</p></div>
+      <div class="card"><h3>Elton John</h3><p>From Madman Across The Water to Pinball Wizard. Search him above and plan your week.</p></div>
+      <div class="card"><h3>The Clarks</h3><p>Pittsburgh rock that earned its classic stripes the local way — one show, one song, one year at a time.</p></div>
+    </div>
+  </section>
+</main>
+<footer>Plailist Radio lives on Channel 92 HD3 — WLTJ 92.9-HD3, Pittsburgh, Pennsylvania.<br>
+History for the analogs is the other guys. We play for tomorrow.<br>
+Questions? Email us at <a href="mailto:questions@plailistradio.com" style="color:#ffd60a">questions@plailistradio.com</a></footer>
+<div class="rainbow"></div>
+<script>
+let SONGS=[];
+const fmtT=d=>d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+const fmtD=d=>d.toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'});
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('plailist-data.json').then(r=>r.json()).then(data=>{
+  SONGS=data.songs.map(s=>({when:new Date(s[0]),artist:s[1],title:s[2],album:s[3]}));
+  render();
+}).catch(()=>{document.getElementById('tomorrow').textContent='Playlist is loading — check back in a moment.';});
+function render(){
+  const now=new Date();
+  const cur=[...SONGS].reverse().find(s=>s.when<=now);
+  const next=SONGS.find(s=>s.when>now);
+  const after=SONGS.filter(s=>s.when>now)[1];
+  document.getElementById('ticker').textContent=
+    (cur?`NOW PLAYING: ${cur.title} — ${cur.artist}  •  `:'')+
+    (next?`UP NEXT ${fmtT(next.when)}: ${next.title} — ${next.artist}  •  `:'')+
+    (after?`THEN ${fmtT(after.when)}: ${after.title} — ${after.artist}  •  `:'')+
+    'WE PLAY FOR TOMORROW  •  PLAILIST RADIO ON 92.9-HD3  •  ';
+  const tom=new Date(now); tom.setDate(tom.getDate()+1);
+  const day=SONGS.filter(s=>s.when.toDateString()===tom.toDateString());
+  document.getElementById('tomorrow').innerHTML=day.length?
+    '<table>'+day.map(s=>`<tr><td class="time">${fmtT(s.when)}</td><td>${esc(s.title)} — ${esc(s.artist)}</td></tr>`).join('')+'</table>'
+    :'Tomorrow\'s playlist publishes soon.';
+  const weekEnd=new Date(now.getTime()+7*864e5);
+  const counts={};
+  SONGS.filter(s=>s.when>=now&&s.when<weekEnd).forEach(s=>{
+    const k=s.artist+' — '+s.title; counts[k]=(counts[k]||0)+1;});
+  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,20);
+  document.getElementById('top20').innerHTML='<table>'+top.map((e,i)=>
+    `<tr><td class="n">${i+1}</td><td>${esc(e[0])}</td><td>${e[1]} plays</td></tr>`).join('')+'</table>';
+}
+function search(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const box=document.getElementById('result');
+  if(!q){box.textContent='Type an artist first.';return;}
+  const now=new Date(), end=new Date(now.getTime()+7*864e5);
+  const hits=SONGS.filter(s=>s.when>=now&&s.when<end&&s.artist.toLowerCase().includes(q));
+  box.innerHTML=hits.length?hits.map(s=>
+    `<b>${fmtD(s.when)} ${fmtT(s.when)}</b> ${esc(s.title)} — ${esc(s.artist)}`).join('<br>')
+    :'No plays scheduled for that artist in the next 7 days. Try another name.';
+}
+document.getElementById('go').addEventListener('click',search);
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')search();});
+setInterval(render,60000);
+</script>
+</body></html>
